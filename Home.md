@@ -2,16 +2,16 @@
 ## UML
 ![UML](images/mvp_az_uml.png)
 ##MVP包中的目录
---model
-	|-MostBasicModel
---presenter
-	|-IPresenter
-	|-MostBasicPresenter
---view
-	|-IActivity
-	|-IView
-	|-MostBasicActivity
-	|-MostBasicFragment
---ActivityLifecycleBindCallbacks
---ApplicationMostBasic
---FragmentLifecycleBindCallbacks
+--model  
+	|-MostBasicModel  
+--presenter  
+	|-IPresenter  
+	|-MostBasicPresenter  
+--view  
+	|-IActivity  
+	|-IView  
+	|-MostBasicActivity  
+	|-MostBasicFragment  
+--ActivityLifecycleBindCallbacks  
+--ApplicationMostBasic  
+--FragmentLifecycleBindCallbacks  
