@@ -15,6 +15,7 @@
 --ActivityLifecycleBindCallbacks  
 --ApplicationMostBasic  
 --FragmentLifecycleBindCallbacks  
+
 核心类只有6个:  
 * ApplicationMostBasic  
 在ApplicationMostBasic中注册了Activity生命周期的监听,并将其生命周期绑定到对应的presenter.  
