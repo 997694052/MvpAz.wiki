@@ -30,4 +30,10 @@ view应该实现的接口.
 ActivityLifecycleBindCallbacks和FragmentLifecycleBindCallbacks依赖该接口,并通过peekPresenter()获取view持有的presenter进行生命周期绑定.  
 createPresenter()方法用于创建presenter.便于在特定的时机实例化持有的presenter.  
 peekApplication()用于提供应用的application.
+* IActivity
+如果Activity内部有需要框架管理的Fragment,应该实现该接口,且重写的hasFragment()方法应该返回true.
+ActivityLifecycleBindCallbacks依赖了接口.
+* IPresenter  
+Presenter所需要实现的接口.  
+ActivityLifecycleBindCallbacks和FragmentLifecycleBindCallbacks依赖了该接口,并将生命周期绑定至该接口对应的方法.
 
