@@ -3,7 +3,7 @@
 ![UML](images/mvp_az_uml.png)
 ## MVP包中的目录
 --model  
-&nbsp;&nbsp;|-MostBasicModel  
+&nbsp;|-MostBasicModel  
 --presenter  
 	|-IPresenter  
 	|-MostBasicPresenter  
